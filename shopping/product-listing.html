@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAMPERS.COM - Occasions</title>
+    <link rel="stylesheet" href="product-listing.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <div class="content-area container page-content">
+            <aside class="sidebar filter-sidebar">
+                <h2 class="sidebar-title">Filter by</h2>
+
+                <div class="filter-group alcohol-filter">
+                    <h3 class="sidebar-heading">ALCOHOL CONTENT</h3>
+                    <label class="checkbox-label"><input type="checkbox"> Cocktails (3)</label>
+                    <label class="checkbox-label"><input type="checkbox" checked> No Alcohol (27)</label>
+                    <a href="#" class="show-more-link">+ Show more</a>
+                </div>
+
+                <div class="collapsible-filter"> <h3 class="sidebar-heading">OCCASION <i class="fas fa-chevron-down"></i></h3> </div>
+                <div class="collapsible-filter"> <h3 class="sidebar-heading">RECIPIENT <i class="fas fa-chevron-down"></i></h3> </div>
+                <div class="collapsible-filter"> <h3 class="sidebar-heading">SUITABLE FOR <i class="fas fa-chevron-down"></i></h3> </div>
+                <div class="collapsible-filter"> <h3 class="sidebar-heading">PRICE <i class="fas fa-chevron-down"></i></h3> </div>
+            </aside>
+
+            <section class="product-grid-section">
+                <div class="top-featured-products products-list">
+                    <div class="product-card featured-card">
+                        <img src="https://via.placeholder.com/250x200?text=Halloween+Hamper" alt="Trick or Treat Hamper">
+                        <div class="card-content">
+                            <p class="name">Trick or Treat Halloween Hamper</p>
+                            <p class="price">£42.00</p>
+                            <button class="add-to-cart-btn" data-product-id="2" data-price="42.00" data-name="Trick or Treat Halloween Hamper">ADD TO CART</button>
+                        </div>
+                    </div>
+                    <div class="product-card featured-card">
+                        <img src="https://via.placeholder.com/250x200?text=Afternoon+Tea" alt="Afternoon Tea Hamper">
+                        <div class="card-content">
+                            <p class="name">The Afternoon Tea Delights Hamper</p>
+                            <p class="price-old">£36.00</p>
+                            <p class="price sale-price">£32.40</p>
+                            <button class="add-to-cart-btn" data-product-id="7" data-price="32.40" data-name="Afternoon Tea Delights Hamper">ADD TO CART</button>
+                        </div>
+                    </div>
+                    <div class="product-card featured-card">
+                        <img src="https://via.placeholder.com/250x200?text=Traditional+Treats" alt="Traditional Treats Hamper">
+                        <div class="card-content">
+                            <p class="name">Traditional Treats Hamper</p>
+                            <p class="price">£50.00</p>
+                            <button class="add-to-cart-btn" data-product-id="8" data-price="50.00" data-name="Traditional Treats Hamper">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2 class="grid-header">All Hampers</h2>
+                <div class="main-product-grid products-list three-col">
+                    <div class="product-card full-card">
+                        <img src="https://via.placeholder.com/300x200?text=Fireside+Feast" alt="Fireside Feast Hamper">
+                        <div class="card-content">
+                            <h4 class="name">Fireside Feast Hamper</h4>
+                            <p class="price">£79.00</p>
+                            <button class="add-to-cart-btn" data-product-id="1" data-price="79.00" data-name="Fireside Feast Hamper">ADD TO CART</button>
+                        </div>
+                    </div>
+                    <div class="product-card full-card sale-card">
+                        <img src="https://via.placeholder.com/300x200?text=Alcohol+Free" alt="Luxury Alcohol Free Hamper">
+                        <span class="sticker">15% off</span>
+                        <div class="card-content">
+                            <h4 class="name">Luxury Alcohol Free Hamper</h4>
+                            <p class="price-old">£99.00</p>
+                            <p class="price sale-price">£84.15</p>
+                            <button class="add-to-cart-btn" data-product-id="9" data-price="84.15" data-name="Luxury Alcohol Free Hamper">ADD TO CART</button>
+                        </div>
+                    </div>
+                    <div class="product-card full-card sale-card">
+                        <img src="https://via.placeholder.com/300x200?text=Prosecco+Tea" alt="Luxury Afternoon Tea with Prosecco Hamper">
+                        <span class="sticker">10% off</span>
+                        <div class="card-content">
+                            <h4 class="name">Luxury Afternoon Tea with Prosecco Hamper</h4>
+                            <p class="price-old">£60.00</p>
+                            <p class="price sale-price">£54.00</p>
+                            <button class="add-to-cart-btn" data-product-id="10" data-price="54.00" data-name="Luxury Afternoon Tea with Prosecco Hamper">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <div id="get-10-off" class="persistent-tab promotion-tab">Get 10% Off</div>
+    <div id="mini-cart-overlay" class="mini-cart hidden"></div>
+    
+    <footer>
+        <div class="rewards-banner green-bg">HAMPERS.COM REWARDS &uarr;</div>
+        <p class="url-hint">https://www.hampers.com/products/fireside-feast-hamper</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

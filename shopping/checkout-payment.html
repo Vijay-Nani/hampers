@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Hampers.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="checkout-page">
+    <header class="main-header simple"></header>
+
+    <main class="container checkout-layout">
+        <section class="checkout-form-column">
+            <div class="breadcrumb">
+                <a href="full-cart.html">Cart</a> &gt; 
+                <a href="checkout-information.html">Information</a> &gt; 
+                <a href="checkout-shipping.html">Shipping</a> &gt; 
+                <span class="active">Payment</span>
+            </div>
+
+            <div class="review-box">
+                <div class="review-line">
+                    <strong>Contact</strong> <span>vijaygopal123@gmail.com</span> <a href="checkout-information.html">Change</a>
+                </div>
+                <div class="review-line">
+                    <strong>Ship to</strong> <span>No. Road no 14, plot no 102, flat no 202, Srivani nagar, Ameerpet, Miyapur, Ullswater street, Hyderabad, LEE 7SU, United Kingdom</span> <a href="checkout-information.html">Change</a>
+                </div>
+                <div class="review-line">
+                    <strong>Shipping method</strong> <span>Free Standard Delivery - Free</span> <a href="checkout-shipping.html">Change</a>
+                </div>
+            </div>
+
+            <h3>PAYMENT</h3>
+            <p style="font-size: 14px; margin-bottom: 15px;">All transactions are secure and encrypted.</p>
+            
+            <form>
+                <div class="payment-methods">
+                    <div class="payment-option credit-card selected">
+                        <label>
+                            <input type="radio" name="payment-method" checked>
+                            <span>Credit card</span>
+                            <div class="card-icons">
+                                <i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-cc-amex"></i><i class="fas fa-plus"></i>
+                            </div>
+                        </label>
+                        <div class="card-details-form">
+                            <input type="text" placeholder="Card number" required>
+                            <div class="form-row split">
+                                <input type="text" placeholder="Expiration date (MM / YY)" required>
+                                <input type="text" placeholder="Security code" required>
+                            </div>
+                            <input type="text" placeholder="Name on card" required>
+                        </div>
+                    </div>
+
+                    <div class="payment-option paypal">
+                        <label>
+                            <input type="radio" name="payment-method">
+                            <span>PayPal</span>
+                            <i class="fab fa-paypal paypal-logo"></i>
+                        </label>
+                    </div>
+                </div>
+
+                <h3>BILLING ADDRESS</h3>
+                <p style="font-size: 14px; margin-bottom: 15px;">Select the address that matches your card or payment method.</p>
+                <div class="shipping-options">
+                    <label class="shipping-option selected">
+                        <input type="radio" name="billing-address" checked>
+                        <span>Same as shipping address</span>
+                    </label>
+                    <label class="shipping-option">
+                        <input type="radio" name="billing-address">
+                        <span>Use a different billing address</span>
+                    </label>
+                </div>
+
+                <div class="checkout-nav">
+                    <a href="checkout-shipping.html">&lt; Return to shipping</a>
+                    <button type="submit" class="btn btn-primary dark-teal-bg-btn">PAY NOW</button>
+                </div>
+            </form>
+        </section>
+
+        <aside class="order-summary-column">
+             <div class="order-totals">
+                <div class="summary-line"><span>Subtotal: 3 items</span><span>£163.00</span></div>
+                <div class="summary-line"><span>Shipping</span><span>Free</span></div>
+                <div class="summary-line total-line"><span>Total</span><span>GBP £163.00</span></div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="checkout-footer"></footer>
+    <script src="script.js"></script>
+</body>
+</html>

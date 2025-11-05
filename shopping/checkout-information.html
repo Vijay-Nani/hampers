@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information - Hampers.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="checkout-page">
+    <header class="main-header simple">
+        <div class="logo-container">
+            <h1 class="logo">h.</h1>
+            <p class="tagline">hampers.com</p>
+        </div>
+    </header>
+
+    <main class="container checkout-layout">
+        <section class="checkout-form-column">
+            <div class="breadcrumb">
+                <a href="full-cart.html">Cart</a> &gt; 
+                <span class="active">Information</span> &gt; 
+                <a href="checkout-shipping.html">Shipping</a> &gt; 
+                <a href="checkout-payment.html">Payment</a>
+            </div>
+
+            <form action="checkout-shipping.html" method="GET">
+                <h3>CONTACT</h3>
+                <div class="form-row">
+                    <input type="email" placeholder="Email" required>
+                    <a href="#">Sign in</a>
+                </div>
+                <label class="checkbox-label">
+                    <input type="checkbox"> Be the first to hear about our latest offers & discounts.
+                </label>
+
+                <h3>SHIPPING ADDRESS</h3>
+                <div class="form-row">
+                    <select><option>United Kingdom</option></select>
+                </div>
+                <div class="form-row split">
+                    <input type="text" placeholder="First name" required>
+                    <input type="text" placeholder="Last name" required>
+                </div>
+                <div class="form-row">
+                    <input type="text" placeholder="Company (optional)">
+                </div>
+                <div class="form-row">
+                    <input type="text" placeholder="Address" required>
+                    <i class="fas fa-search-location"></i>
+                </div>
+                <div class="form-row">
+                    <input type="text" placeholder="Apartment, suite, etc. (optional)">
+                </div>
+                <div class="form-row split">
+                    <input type="text" placeholder="City" required>
+                    <input type="text" placeholder="Postcode" required>
+                </div>
+                <div class="form-row">
+                    <input type="tel" placeholder="Phone (optional)">
+                </div>
+
+                <div class="checkout-nav">
+                    <a href="full-cart.html">&lt; Return to cart</a>
+                    <button type="submit" class="btn btn-primary dark-teal-bg-btn">CONTINUE TO SHIPPING</button>
+                </div>
+            </form>
+        </section>
+
+        <aside class="order-summary-column">
+            <div class="product-summary-list">
+                <div class="summary-item">
+                    <img src="https://via.placeholder.com/60x60?text=FF" alt="Fireside Feast Hamper">
+                    <div><p>Fireside Feast Hamper</p></div>
+                    <p class="price">£79.00</p>
+                </div>
+                <div class="summary-item">
+                    <img src="https://via.placeholder.com/60x60?text=TT" alt="Trick or Treat Hamper">
+                    <div><p>Trick or Treat Halloween Hamper</p></div>
+                    <p class="price">£84.00</p>
+                </div>
+            </div>
+
+            <div class="gift-message-section">
+                <h4>Gift message</h4>
+                <p>Add a complimentary message to your order, for all recipients.</p>
+                <textarea placeholder="Enter your gift message (optional)"></textarea>
+                <span class="char-count">Maximum 280 characters</span>
+            </div>
+            
+            <label class="checkbox-label rewards-check">
+                <input type="checkbox"> Don't miss out! Log in to earn and redeem rewards.
+            </label>
+
+            <div class="discount-section">
+                <input type="text" placeholder="Discount code">
+                <button class="btn btn-apply">APPLY</button>
+            </div>
+
+            <div class="order-totals">
+                <div class="summary-line"><span>Subtotal: 3 items</span><span>£163.00</span></div>
+                <div class="summary-line"><span>Shipping</span><span>Calculated at next step</span></div>
+                <div class="summary-line total-line"><span>Total</span><span>GBP £163.00</span></div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="checkout-footer">
+        <a href="#">Refund policy</a> | <a href="#">Shipping policy</a> | <a href="#">Privacy policy</a> | <a href="#">Terms of service</a> | <a href="#">Contact</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

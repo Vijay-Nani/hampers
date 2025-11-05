@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hampers.com - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- GLOBAL & RESET --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f8f8f8; /* Light background for a clean look */
+            display: flex; /* Use flexbox to center content */
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Full viewport height */
+            padding: 20px; /* Padding around the form */
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+        a:hover { color: #8A0303; } /* Rich red for hover */
+
+        /* --- UTILITY CLASSES (for buttons and links) --- */
+        .red-bg { background-color: #8A0303; color: #fff; } 
+        .dark-teal-bg { background-color: #004d4d; color: #fff; }
+        .yellow-bg { background-color: #ffc107; color: #333; }
+
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+            text-transform: uppercase;
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            text-align: center;
+            display: block;
+            font-size: 15px;
+            border-radius: 50px; /* Pill shape */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle default shadow */
+            width: 100%;
+            margin-top: 20px; /* Space above buttons */
+        }
+        .btn:hover {
+            transform: translateY(-2px); /* Slight lift effect */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* More pronounced shadow on hover */
+        }
+        .btn:active {
+            transform: translateY(0); /* Press down effect */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- CUSTOM CSS LOGO --- */
+        .auth-logo {
+            text-align: center;
+            margin-bottom: 40px; /* More space below logo */
+        }
+        .auth-logo .logo-text {
+            font-family: 'Playfair Display', serif; /* Elegant font for the logo */
+            font-size: 50px; /* Large logo text */
+            font-weight: 700;
+            line-height: 1;
+            color: #333; /* Dark color for brand text */
+        }
+        .auth-logo .tagline-text {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            color: #888;
+            margin-top: 5px; /* Space between logo and tagline */
+            text-transform: uppercase;
+            letter-spacing: 2px; /* Wider letter spacing for elegance */
+            font-weight: 400;
+        }
+
+        /* --- AUTHENTICATION FORM CONTAINER --- */
+        .form-card {
+            background-color: #ffffff;
+            padding: 50px; /* More padding for a premium feel */
+            border-radius: 15px; /* Softer rounded corners */
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1); /* Deeper, softer shadow */
+            width: 100%;
+            max-width: 450px; /* Wider form for better balance */
+        }
+
+        .form-card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            margin-bottom: 25px;
+            color: #333;
+            text-align: center;
+            display: none; /* Hide H2, using logo instead */
+        }
+
+        /* --- INPUT FIELDS --- */
+        .input-group {
+            margin-bottom: 25px; /* More space between input groups */
+        }
+        .input-group label {
+            display: block;
+            font-size: 15px;
+            font-weight: 500;
+            color: #555;
+            margin-bottom: 10px; /* Space between label and input */
+        }
+        .input-group input {
+            width: 100%;
+            padding: 14px 18px; /* Larger padding for inputs */
+            border: 1px solid #e0e0e0; /* Lighter border color */
+            border-radius: 10px; /* Slightly more rounded inputs */
+            font-size: 16px;
+            color: #333;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .input-group input:focus {
+            border-color: #004d4d; /* Dark teal focus color */
+            outline: none;
+            box-shadow: 0 0 8px rgba(0, 77, 77, 0.15); /* Teal glow on focus */
+        }
+
+        /* --- FORM FOOTER (Links) --- */
+        .form-footer {
+            margin-top: 30px; /* More space above footer */
+            text-align: center;
+            font-size: 14px;
+            color: #888;
+            display: flex;
+            justify-content: center;
+            gap: 15px; /* More space between footer links */
+        }
+        .form-footer a {
+            color: #004d4d; /* Dark teal for links */
+            font-weight: 500;
+            position: relative;
+            padding-bottom: 2px; /* For subtle underline effect */
+        }
+        .form-footer a:hover {
+            color: #8A0303;
+            text-decoration: underline; /* Clearer hover for links */
+        }
+        .form-footer span {
+            color: #ccc; /* Lighter separator */
+        }
+        .instruction-text {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* --- VISIBILITY CONTROL CSS (for switching forms) --- */
+        .auth-form {
+            display: none; /* Hide all forms by default */
+        }
+        .auth-form.active {
+            display: block; /* Show only the active form */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-card">
+        
+        <div class="auth-logo">
+            <div class="logo-text">hampers.com</div>
+            <p class="tagline-text">bringing joy to gifting</p>
+        </div>
+        
+        <form id="login-form" class="auth-form active">
+            <div class="input-group">
+                <label for="login-email">Email Address</label>
+                <input type="email" id="login-email" name="email" required autocomplete="email">
+            </div>
+            <div class="input-group">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" name="password" required autocomplete="current-password">
+            </div>
+            
+            <button type="submit" class="btn red-bg">Login</button>
+            
+            <div class="form-footer">
+                <a href="#" class="link-secondary" onclick="showForm('forgot-password-form'); return false;">Forgot Password?</a>
+                <span>|</span>
+                <a href="#" class="link-secondary" onclick="showForm('create-account-form'); return false;">Create Account</a>
+            </div>
+        </form>
+
+        <form id="create-account-form" class="auth-form">
+            <div class="input-group">
+                <label for="register-name">Full Name</label>
+                <input type="text" id="register-name" name="name" required autocomplete="name">
+            </div>
+            <div class="input-group">
+                <label for="register-email">Email Address</label>
+                <input type="email" id="register-email" name="email" required autocomplete="email">
+            </div>
+            <div class="input-group">
+                <label for="register-password">Create Password</label>
+                <input type="password" id="register-password" name="password" required autocomplete="new-password">
+            </div>
+            
+            <button type="submit" class="btn dark-teal-bg">Create Account</button>
+
+            <div class="form-footer">
+                <a href="#" class="link-secondary" onclick="showForm('login-form'); return false;">Already have an account? Login</a>
+            </div>
+        </form>
+
+        <form id="forgot-password-form" class="auth-form">
+            <p class="instruction-text">Enter your email address and we'll send you a link to reset your password.</p>
+            <div class="input-group">
+                <label for="reset-email">Email Address</label>
+                <input type="email" id="reset-email" name="email" required autocomplete="email">
+            </div>
+            
+            <button type="submit" class="btn yellow-bg">Send Reset Link</button>
+
+            <div class="form-footer">
+                <a href="#" class="link-secondary" onclick="showForm('login-form'); return false;">Return to Login</a>
+            </div>
+        </form>
+
+    </div>
+
+    <script>
+        function showForm(formId) {
+            // Hide all forms
+            document.querySelectorAll('.auth-form').forEach(form => {
+                form.classList.remove('active');
+            });
+            
+            // Show the requested form
+            const targetForm = document.getElementById(formId);
+            if (targetForm) {
+                targetForm.classList.add('active');
+            }
+        }
+
+        // Set login form as active initially if it's not already
+        document.addEventListener('DOMContentLoaded', () => {
+            const initialForm = document.querySelector('.auth-form.active');
+            if (!initialForm) {
+                document.getElementById('login-form').classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>

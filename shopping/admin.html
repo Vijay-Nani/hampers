@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAMPERS.COM - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ADMIN PAGE CSS (Added to the end of your existing CSS) */
+        /* See Section 2 below for the CSS to paste */
+    </style>
+</head>
+<body>
+
+    <header class="main-header admin-header">
+        <div class="logo-container">
+            <a href="#" class="logo">h.</a>
+            <p class="tagline">Admin Order Management</p>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <h2>Order Management Dashboard 📦</h2>
+        <div class="dashboard-controls">
+            <p class="order-count">Total Orders: <span id="total-order-count">0</span></p>
+            <button id="refresh-orders-btn" class="btn dark-teal-bg-btn">
+                <i class="fas fa-sync-alt"></i> Refresh
+            </button>
+        </div>
+        
+        <div class="order-list-wrapper">
+            <table class="order-table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer Name</th>
+                        <th>Items Count</th>
+                        <th>Total Amount</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="order-table-body">
+                    </tbody>
+            </table>
+            
+            <p id="no-orders-message" style="text-align:center; padding: 40px; display:none;">
+                No orders found.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // ... Admin JavaScript Code ... 
+
+
+
+
+
+
+        // --- ADMIN DASHBOARD SCRIPT ---
+
+document.addEventListener('DOMContentLoaded', () => {
+    const orderTableBody = document.getElementById('order-table-body');
+    const totalOrderCount = document.getElementById('total-order-count');
+    const refreshBtn = document.getElementById('refresh-orders-btn');
+    const noOrdersMessage = document.getElementById('no-orders-message');
+
+    // --- SIMULATED ORDER DATA ---
+    // In a real application, this data would come from a server API call.
+    let simulatedOrders = [
+        { 
+            id: 'HMP-2025-1001', 
+            customer: 'Jane Doe', 
+            items: 3, 
+            total: 121.00, 
+            status: 'Delivered', 
+            date: '2025-10-28',
+            details: [
+                { name: "Fireside Feast Hamper", qty: 1, price: 79.00 },
+                { name: "Luxury Tea Box", qty: 2, price: 21.00 }
+            ]
+        },
+        { 
+            id: 'HMP-2025-1002', 
+            customer: 'John Smith', 
+            items: 1, 
+            total: 42.00, 
+            status: 'Processing', 
+            date: '2025-11-01',
+            details: [
+                { name: "Trick or Treat Halloween Hamper", qty: 1, price: 42.00 }
+            ]
+        },
+        { 
+            id: 'HMP-2025-1003', 
+            customer: 'Alice Brown', 
+            items: 5, 
+            total: 250.50, 
+            status: 'Shipped', 
+            date: '2025-11-04',
+            details: [
+                { name: "Gourmet Cheese Selection", qty: 5, price: 50.10 }
+            ]
+        }
+    ];
+
+    /**
+     * Renders the simulated order data into the table.
+     */
+    function renderOrders() {
+        let html = '';
+        let count = simulatedOrders.length;
+        
+        if (count === 0) {
+            noOrdersMessage.style.display = 'block';
+            orderTableBody.innerHTML = '';
+            totalOrderCount.textContent = '0';
+            return;
+        } else {
+            noOrdersMessage.style.display = 'none';
+        }
+
+
+        simulatedOrders.forEach(order => {
+            const totalUSD = `£${order.total.toFixed(2)}`;
+            const statusClass = order.status.toLowerCase().replace(' ', ''); // e.g., 'delivered'
+
+            html += `
+                <tr data-order-id="${order.id}">
+                    <td class="order-id">${order.id}</td>
+                    <td>${order.customer}</td>
+                    <td>${order.items}</td>
+                    <td class="order-total">${totalUSD}</td>
+                    <td><span class="status-badge ${statusClass}">${order.status}</span></td>
+                    <td>${order.date}</td>
+                    <td>
+                        <button class="action-btn view-order" data-id="${order.id}">View Details</button>
+                    </td>
+                </tr>
+            `;
+        });
+
+        orderTableBody.innerHTML = html;
+        totalOrderCount.textContent = count;
+    }
+
+    /**
+     * Placeholder function to simulate viewing order details.
+     */
+    function viewOrderDetails(orderId) {
+        const order = simulatedOrders.find(o => o.id === orderId);
+        if (order) {
+            let detailList = order.details.map(item => 
+                `<li>${item.qty}x ${item.name} (£${item.price.toFixed(2)} each)</li>`
+            ).join('');
+
+            alert(`
+                Order ID: ${order.id}
+                Customer: ${order.customer}
+                Status: ${order.status}
+                Total: £${order.total.toFixed(2)}
+
+                --- Items ---
+                ${detailList}
+            `);
+        }
+    }
+
+    // --- Event Listeners ---
+    
+    // Delegated click handler for the "View Details" button
+    orderTableBody.addEventListener('click', (e) => {
+        if (e.target.classList.contains('view-order')) {
+            const orderId = e.target.getAttribute('data-id');
+            viewOrderDetails(orderId);
+        }
+    });
+
+    // Refresh button functionality (simulates re-fetching data)
+    refreshBtn.addEventListener('click', () => {
+        refreshBtn.classList.add('btn-loading');
+        // Simulate a network delay
+        setTimeout(() => {
+            // Optional: add a new dummy order here to show refresh works
+            // simulatedOrders.unshift({ id: 'HMP-2025-1004', customer: 'New Customer', items: 1, total: 10.00, status: 'Processing', date: '2025-11-05', details: [] }); 
+            renderOrders();
+            refreshBtn.classList.remove('btn-loading');
+        }, 800);
+    });
+
+    // Initial render
+    renderOrders();
+});
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAMPERS.COM - bringing joy to gifting</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+
+    <!--
+    <div id="top-bar">
+        <div class="container">
+            <span class="left-text">Luxury Gift Hampers & Basins</span>
+            <div class="social-icons">
+                <i class="fab fa-youtube"></i>
+                <i class="fas fa-envelope"></i>
+                <i class="fas fa-map-marker-alt"></i>
+                <i class="fab fa-microsoft"></i>
+                <i class="fas fa-badge-check"></i>
+                <i class="fas fa-truck-moving"></i>
+            </div>
+            <span class="right-text">New Tab</span>
+            <i class="fas fa-search icon search-small"></i>
+        </div>
+    </div>
+-->
+    <header class="main-header">
+        <div class="logo-container">
+            <h1 class="logo">h.</h1>
+            <p class="tagline">HAMPERS.COM bringing joy to gifting</p>
+        </div>
+    </header>
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">ALL GIFTS</a></li>
+                <li><a href="product-listing.html">AUTUMN</a></li>
+                <li><a href="#">CHRISTMAS</a></li>
+                <li><a href="product-listing.html" class="active-nav-link">BY OCCASION</a></li>
+                <li><a href="#">BY CONTENT</a></li>
+                <li><a href="#">GIFT INSPIRATION</a></li>
+                <li><a href="#">CORPORATE</a></li>
+                <li><a href="#">REWARDS</a></li>
+            </ul>
+            <div class="nav-right">
+                <span class="currency">United Kingdom | GBP £</span>
+ 
+                <li> <a href="auth.html" class="active-nav-link"><i class="fas fa-user icon person"></i></a> </li>
+                <i class="fas fa-shopping-cart icon cart open-cart" data-item-count="0"></i>
+                <i class="fas fa-search icon search-large"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="promo-banner red-bg">
+        Christmas has arrived at hampers.com! Shop early to SAVE 15% and enjoy FREE Christmas delivery with code **FESTIVE15** &rarr;
+    </div>
+    
+    <main>
+
+
+        <div class="hero-section homepage-hero">
+            <div class="hero-background" id="hero-background-slideshow">
+                <div class="slide current"></div> 
+                <div class="slide"></div>
+                <div class="slide"></div>
+                <div class="slide"></div>
+                <div class="slide"></div>
+            </div>
+            
+            <div class="hero-text">
+                <p class="small-text">Home</p>
+                <h2 class="large-text">gift range</h2>
+            </div>
+        </div>
+
+        <div class="horizontal-scroll-hampers-wrapper container">
+            <div class="horizontal-scroll-hampers" id="auto-scroll-hampers">
+                
+                <div class="scroll-item dark-festive"><img src="rewards_homepage_banner.webp" width="230px" alt="Hamper 1"></div>
+                <div class="scroll-item tea-cookies"><img src="5530.jpg" width="230px" alt="Hamper 2"></div>
+                <div class="scroll-item wine-greenery"><img src="best-vegan-hampers.jpg" width="230px" alt="Hamper 3"></div>
+                <div class="scroll-item dark-festive"><img src="cheese-wine-lovers-gift-hamper_2.jpg" width="230px" alt="Hamper 4"></div>
+                <div class="scroll-item tea-cookies"><img src="Vegan-Hamper-e1634546813292.jpg" width="230px" alt="Hamper 5"></div>
+                
+                <div class="scroll-item dark-festive"><img src="5.webp" width="230px" alt="Hamper 1"></div>
+                <div class="scroll-item tea-cookies"><img src="6.jpg" width="230px" alt="Hamper 2"></div>
+                <div class="scroll-item wine-greenery"><img src="7.jpg" width="230px" alt="Hamper 3"></div>
+                <div class="scroll-item dark-festive"><img src="8.jpg" width="230px" alt="Hamper 4"></div>
+                <div class="scroll-item tea-cookies"><img src="9.jpg" width="230px" alt="Hamper 5"></div>
+                
+            </div>
+        </div>
+
+
+        <div class="content-area container page-content">
+            <section class="product-grid-section">
+                <div class="main-product-grid three-col">
+                    <div class="product-card full-card">
+                        <img src="rewards_homepage_banner.webp" alt="Dark Winter Hamper">
+                        <h4 class="name">Dark Winter Hamper</h4>
+                        <p class="price">£45.00</p>
+                        <button class="add-to-cart-btn" data-product-id="4" data-price="45.00" data-name="Dark Winter Hamper">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="5530.jpg" alt="Festive Tea Delight">
+                        <h4 class="name">Festive Tea Delight</h4>
+                        <p class="price">£35.00</p>
+                        <button class="add-to-cart-btn" data-product-id="5" data-price="35.00" data-name="Festive Tea Delight">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="best-vegan-hampers.jpg" alt="Prosecco & Preserve">
+                        <h4 class="name">Prosecco & Preserve</h4>
+                        <p class="price">£55.00</p>
+                        <button class="add-to-cart-btn" data-product-id="6" data-price="55.00" data-name="Prosecco & Preserve">ADD TO CART</button>
+                    </div>
+                     <div class="product-card full-card">
+                        <img src="cheese-wine-lovers-gift-hamper_2.jpg" alt="Dark Winter Hamper">
+                        <h4 class="name">Dark Winter Hamper</h4>
+                        <p class="price">£45.00</p>
+                        <button class="add-to-cart-btn" data-product-id="4" data-price="45.00" data-name="Dark Winter Hamper">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="Vegan-Hamper-e1634546813292.jpg" alt="Festive Tea Delight">
+                        <h4 class="name">Festive Tea Delight</h4>
+                        <p class="price">£35.00</p>
+                        <button class="add-to-cart-btn" data-product-id="5" data-price="35.00" data-name="Festive Tea Delight">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="5.webp" alt="Prosecco & Preserve">
+                        <h4 class="name">Prosecco & Preserve</h4>
+                        <p class="price">£55.00</p>
+                        <button class="add-to-cart-btn" data-product-id="6" data-price="55.00" data-name="Prosecco & Preserve">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="6.jpg" alt="Festive Tea Delight">
+                        <h4 class="name">Festive Tea Delight</h4>
+                        <p class="price">£35.00</p>
+                        <button class="add-to-cart-btn" data-product-id="5" data-price="35.00" data-name="Festive Tea Delight">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="7.jpg" alt="Prosecco & Preserve">
+                        <h4 class="name">Prosecco & Preserve</h4>
+                        <p class="price">£55.00</p>
+                        <button class="add-to-cart-btn" data-product-id="6" data-price="55.00" data-name="Prosecco & Preserve">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="8.jpg" alt="Festive Tea Delight">
+                        <h4 class="name">Festive Tea Delight</h4>
+                        <p class="price">£35.00</p>
+                        <button class="add-to-cart-btn" data-product-id="5" data-price="35.00" data-name="Festive Tea Delight">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="9.jpg" alt="Prosecco & Preserve">
+                        <h4 class="name">Prosecco & Preserve</h4>
+                        <p class="price">£55.00</p>
+                        <button class="add-to-cart-btn" data-product-id="6" data-price="55.00" data-name="Prosecco & Preserve">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="10.jpg" alt="Festive Tea Delight">
+                        <h4 class="name">Festive Tea Delight</h4>
+                        <p class="price">£35.00</p>
+                        <button class="add-to-cart-btn" data-product-id="5" data-price="35.00" data-name="Festive Tea Delight">ADD TO CART</button>
+                    </div>
+                    <div class="product-card full-card">
+                        <img src="11.webp" alt="Prosecco & Preserve">
+                        <h4 class="name">Prosecco & Preserve</h4>
+                        <p class="price">£55.00</p>
+                        <button class="add-to-cart-btn" data-product-id="6" data-price="55.00" data-name="Prosecco & Preserve">ADD TO CART</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="video-showcase">
+            <div class="container">
+                <h2 class="video-heading">SEE OUR LUXURY HAMPERS IN ACTION</h2>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <video controls poster="video-poster-1.jpg">
+                            <source src="video-1.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p class="video-caption">The Christmas Collection Hamper</p>
+                    </div>
+                    <div class="video-item">
+                        <video controls poster="video-poster-2.jpg">
+                            <source src="video-2.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p class="video-caption">Gourmet Food & Wine Selection</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-us-section dark-teal-bg">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        <section class="about-us-section dark-teal-bg">
+            <div class="container">
+                <h2 class="about-us-heading">Handmade food & drink gift hampers and gift baskets for all occasions</h2>
+                <div class="about-us-content">
+                    <p>For the times when one bottle of wine or gift card just isn’t enough to convey your thoughts and feelings, and you want to show your parents, siblings, best friends, favourite couple or a colleague just how much you care. What better way to do this than with a beautiful food gift hamper, gift basket or gift box from **hampers.com**! For the times when you want to go above and beyond what may be expected to show you’re happy, excited and proud of them for their unexpected news, achievements and successes.</p>
+                    <p>Don’t give anything other than a handmade, **luxury gift box or hamper** full of the finest foods & drinks - with or without alcohol. From champagne and prosecco to Elderflower Presse and non-alcoholic beer; from cheese and crackers to gourmet chocolates and hand-baked biscuits, your only struggle will be deciding just what food gift basket to buy for your nearest and dearest and whether or not to order yourself a cheeky treat at the same time!</p>
+                    <p>Bring a smile on the face of your favourite foodie with The Cheese Lovers Hamper, make a sweet toothed friend feel on cloud nine with the Chocolate Indulgence Hamper or express your admiration and fondness to your favourite couple with The Regency Hamper. Whatever their tastes, likes and dislikes, we’ve got your gift hamper or gift box for them sorted.</p>
+                    <p>For those of you looking for a delicious gift hamper for dad, we've got an extensive selection of the perfect gifts for Fathers' Day available to treat your dad this June 20th! And if all that doesn’t tickle your fancy, we’ve got a huge range of seasonal hampers, including our UK Christmas hampers range, Mother's day hampers and Easter hampers, as well as all of your favourites such as gin hampers, chocolate hampers and more. Being one of the finest suppliers of gift baskets and gift hampers in the UK, we also have **free UK hamper delivery available**.</p>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+    
+    <div id="get-10-off" class="persistent-tab">Get 10% Off</div>
+    <div id="mini-cart-overlay" class="mini-cart hidden">
+        <div class="cart-header">
+            <h3>MY CART</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="shipping-progress">
+            <p>Your order qualifies for free shipping!</p>
+            <div class="progress-bar full"></div>
+        </div>
+        <div class="cart-items-list">
+            </div>
+        <div class="cart-summary">
+            <div class="subtotal">
+                <span>Total</span>
+                <span class="total-price">£0.00 GBP</span>
+            </div>
+            <a href="full-cart.html" class="btn btn-primary yellow-bg">VIEW CART</a>
+            <button class="btn btn-secondary">SEND TO MULTIPLE ADDRESSES</button>
+        </div>
+    </div>
+
+
+<section class="reviews-section">
+            <div class="container">
+                <h2 class="reviews-heading">hampers.com reviews</h2>
+                <p class="reviews-tagline">Discover the power of customer satisfaction through their inspiring stories</p>
+
+                <div class="review-carousel">
+                    <button class="carousel-nav prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="review-cards-wrapper">
+                        
+                        <div class="review-card">
+                            <div class="card-header">
+                                <strong>David Thonger</strong> 
+                                <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span>
+                            </div>
+                            <p class="verified"><i class="fas fa-check-circle"></i> Verified Customer</p>
+                            <p class="review-text">Very convenient (whoever has time to put together their own gift hampers - good for you!) It was a nice treat for a friend on their birthday - perfect 🥳</p>
+                            <p class="location-date">Bournemouth, United Kingdom, 3 days ago</p>
+                        </div>
+                        
+                        <div class="review-card">
+                            <div class="card-header">
+                                <strong>Pia</strong> 
+                                <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                            </div>
+                            <p class="verified"><i class="fas fa-check-circle"></i> Verified Customer</p>
+                            <p class="review-text">The staff was very helpfull and generousm when the delivery company made some mistakes. So thanks for all the effort.</p>
+                            <p class="location-date">3 days ago</p>
+                        </div>
+                        
+                        <div class="review-card">
+                            <div class="card-header">
+                                <strong>Stephanie Gould</strong> 
+                                <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span>
+                            </div>
+                            <p class="verified"><i class="fas fa-check-circle"></i> Verified Customer</p>
+                            <p class="review-text">Thank you it arrived as requested. It was for my brothers birthday and he is a very happy man. He is looking forward to trying it all.</p>
+                            <p class="location-date">5 days ago</p>
+                        </div>
+                        
+                        <div class="review-card">
+                            <div class="card-header">
+                                <strong>Priscilla Neumann</strong> 
+                                <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span>
+                            </div>
+                            <p class="verified"><i class="fas fa-check-circle"></i> Verified Customer</p>
+                            <p class="review-text">Wonderful way to send a gift. Sent from New York to London. Arrived on time. Very good choices and very good service.</p>
+                            <p class="location-date">6 days ago</p>
+                        </div>
+                        
+                        <div class="review-card">
+                            <div class="card-header">
+                                <strong>John Doe</strong> 
+                                <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                            </div>
+                            <p class="verified"><i class="fas fa-check-circle"></i> Verified Customer</p>
+                            <p class="review-text">Fantastic quality and presentation. The hamper was loved by the recipient! Will definitely be ordering again.</p>
+                            <p class="location-date">1 day ago</p>
+                        </div>
+
+                    </div>
+                    <button class="carousel-nav next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <div class="reviews-summary">
+                    <p class="pause-btn">| | Pause</p>
+                    <img src="reviews-badge.png" alt="Reviews.io logo" class="reviews-logo">
+                    <p class="rating-text">Excellent <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span> based on <strong>29,712</strong> reviews</p>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+        <div class="bottom-banner-image">
+            <div class="container">
+                <div class="banner-content">
+                    <h3>still looking for the perfect gift hamper?</h3>
+                    <a href="#" class="btn btn-primary yellow-bg">SHOP ALL GIFTS <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <section class="newsletter-signup-section">
+            <div class="container">
+                <h3 class="newsletter-heading">get 10% off your first order!</h3>
+                <p>Be the first to hear about our latest offers & discounts</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter email address" class="email-input">
+                    <button type="submit" class="btn yellow-bg btn-join">JOIN</button>
+                </form>
+            </div>
+        </section>
+
+        </main>
+    
+    <div id="get-10-off" class="persistent-tab">Get 10% Off</div>
+    <div id="mini-cart-overlay" class="mini-cart hidden">
+        <div class="cart-header">
+            <h3>MY CART</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="shipping-progress">
+            <p>Your order qualifies for free shipping!</p>
+            <div class="progress-bar full"></div>
+        </div>
+        <div class="cart-items-list">
+            </div>
+        <div class="cart-summary">
+            <div class="subtotal">
+                <span>Total</span>
+                <span class="total-price">£0.00 GBP</span>
+            </div>
+            <a href="full-cart.html" class="btn btn-primary yellow-bg">VIEW CART</a>
+            <button class="btn btn-secondary">SEND TO MULTIPLE ADDRESSES</button>
+        </div>
+    </div>
+    
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+<footer>
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-badges">
+                    <img src="licence.png" alt="Company Certifications and Badges">
+                </div>
+
+                 <div class="footer-badges">
+                    <img src="vecteezy_ai-generated-birthday-gift-christmas-gift-red-box-with_36569330.png" alt="Company Certifications and Badges">
+                </div>
+                <div class="footer-social">
+                    <span>SOCIAL</span>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-column info-text">
+                    <p>The hampers symbol is a registered trademark (UK00003495330) of Clearwater Hampers Ltd.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>HERE TO HELP</h4>
+                    <ul>
+                        <li><a href="#">MY ACCOUNT</a></li>
+                        <li><a href="#">ORDER TRACKING</a></li>
+                        <li><a href="#">FAQS</a></li>
+                        <li><a href="#">DELIVERY</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>GENERAL INFORMATION</h4>
+                    <ul>
+                        <li><a href="#">ABOUT US</a></li>
+                        <li><a href="#">CAREERS</a></li>
+                        <li><a href="#">PEOPLE PLANET & COMMUNITY</a></li>
+                        <li><a href="#">HAMPERS REWARDS</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column company-address">
+                    <p>Clearwater Hampers Ltd</p>
+                    <p>36 Innovation Drive</p>
+                    <p>Milton Park, Abingdon</p>
+                    <p>Oxfordshire</p>
+                    <p>OX14 4RT</p>
+                    <p>VAT NUMBER</p>
+                    <p>907467994</p>
+                    <p>AWRS NUMBER</p>
+                    <p>KIAW100000101727</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="copyright">&copy; 2023. Hampers.com - All rights reserved. | <a href="#">Refund policy</a> | <a href="#">Privacy Policy</a> | <a href="#">Terms of service</a> | <a href="#">Contact information</a> | <a href="#">Shipping policy</a></p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-discover"></i>
+                    <i class="fab fa-paypal"></i>
+                    <img src="https://i.ibb.co/S07Y293/payment-methods.png" alt="Payment Methods" class="custom-payment-icons">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>

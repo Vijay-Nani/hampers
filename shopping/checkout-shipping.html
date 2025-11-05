@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping - Hampers.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="checkout-page">
+    <header class="main-header simple"></header>
+
+    <main class="container checkout-layout">
+        <section class="checkout-form-column">
+            <div class="breadcrumb">
+                <a href="full-cart.html">Cart</a> &gt; 
+                <a href="checkout-information.html">Information</a> &gt; 
+                <span class="active">Shipping</span> &gt; 
+                <a href="checkout-payment.html">Payment</a>
+            </div>
+
+            <div class="review-box">
+                <div class="review-line">
+                    <strong>Contact</strong>
+                    <span>vijaygopal127@gmail.com</span>
+                    <a href="checkout-information.html">Change</a>
+                </div>
+                <div class="review-line">
+                    <strong>Ship to</strong>
+                    <span>No. Road no 14, plot no 102, flat no 202, Srivani nagar, Ameerpet, Miyapur, Ullswater street, Hyderabad, LEE 7SU, United Kingdom</span>
+                    <a href="checkout-information.html">Change</a>
+                </div>
+            </div>
+
+            <h3>SHIPPING METHOD</h3>
+            <form action="checkout-payment.html" method="GET">
+                <div class="shipping-options">
+                    <label class="shipping-option selected">
+                        <input type="radio" name="shipping" checked>
+                        <span>Free Standard Delivery</span>
+                        <span>Free</span>
+                    </label>
+                    <label class="shipping-option">
+                        <input type="radio" name="shipping">
+                        <span>Named Day Delivery</span>
+                        <span>£17.97</span>
+                    </label>
+                    <label class="shipping-option">
+                        <input type="radio" name="shipping">
+                        <span>Sunday Delivery</span>
+                        <span>£23.97</span>
+                    </label>
+                    <label class="shipping-option">
+                        <input type="radio" name="shipping">
+                        <span>Named Day Pre 12 Delivery</span>
+                        <span>£32.97</span>
+                    </label>
+                </div>
+
+                <div class="checkout-nav">
+                    <a href="checkout-information.html">&lt; Return to information</a>
+                    <button type="submit" class="btn btn-primary dark-teal-bg-btn">CONTINUE TO PAYMENT</button>
+                </div>
+            </form>
+        </section>
+
+        <aside class="order-summary-column">
+             <div class="order-totals">
+                <div class="summary-line"><span>Subtotal: 3 items</span><span>£163.00</span></div>
+                <div class="summary-line"><span>Shipping</span><span>Free</span></div>
+                <div class="summary-line total-line"><span>Total</span><span>GBP £163.00</span></div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="checkout-footer"></footer>
+    <script src="script.js"></script>
+</body>
+</html>
